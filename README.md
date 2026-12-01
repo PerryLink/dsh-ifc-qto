@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ifc-qto-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-ifc-qto-hero-zh-light.webp" width="100%" alt="dsh-ifc-qto 横幅：从 IFC STEP 文本里逐行取出构件与工程量，三项单位声明齐全，0 值 NetSideArea 被标为非正数；汇总为长度 8 100 mm、面积 86.4 m²、体积 25.92 m³，并导出 11 行 CSV">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-zh-light.webp" width="100%" alt="dsh-ifc-qto 横幅：从 IFC STEP 文本里逐行取出构件与工程量，三项单位声明齐全，0 值 NetSideArea 被标为非正数；汇总为长度 8 100 mm、面积 86.4 m²、体积 25.92 m³，并导出 11 行 CSV">
 </picture>
 
 # dsh-ifc-qto
@@ -46,8 +46,8 @@ dsh plugin --profile <profile> add dsh-ifc-qto
 **输出**：构件清单（类型、数量、名称）、工程量汇总（长度/面积/体积的笔数、合计、最小/最大）、数据质量提示；CSV 写到 `$DSH_HOME/storages/dsh-ifc-qto/exports/`。**不改原文件，不上传。**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ifc-qto-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ifc-qto-flow-v5-light.svg" width="100%" alt="dsh-ifc-qto 结构：本地 .ifc 文本（ISO-10303-21 / IFC4）分给两个读取器——ifc_unit_check 盖三项单位声明，ifc_ingest 解析出 14 类构件与 3 类工程量并以 model_id 存入 storage domain ifc 的 models 表；取量底稿按计量类型算 count/total/min/max 并标出非正数问题，ifc_export_csv 撕下 CSV 条（11 行 + sha256）">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-flow-v5-light.svg" width="100%" alt="dsh-ifc-qto 结构：本地 .ifc 文本（ISO-10303-21 / IFC4）分给两个读取器——ifc_unit_check 盖三项单位声明，ifc_ingest 解析出 14 类构件与 3 类工程量并以 model_id 存入 storage domain ifc 的 models 表；取量底稿按计量类型算 count/total/min/max 并标出非正数问题，ifc_export_csv 撕下 CSV 条（11 行 + sha256）">
 </picture>
 
 ## 三步上手
@@ -152,11 +152,11 @@ ifc_export_csv   11 rows -> exports/ifc_92f1f2cfc519059a.csv (sha256 3e8f62d3e7f
 
 ## 实测数据
 
-![dsh-ifc-qto quickstart 真实运行输出：6 个构件、6 条工程量、1 个数据质量问题](docs/assets/quickstart.png)
+![dsh-ifc-qto quickstart 真实运行输出：6 个构件、6 条工程量、1 个数据质量问题](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/quickstart.png)
 
 *上图是 `node samples/quickstart/run.mjs` 在自带合成样例上的真实捕获（2026-11-02），与 `samples/quickstart/expected/console.txt` 逐行一致；合成样例只有虚构项目/构件编号，没有客户模型。*
 
-![dsh-ifc-qto quickstart 真实运行输出：6 个构件、6 条工程量、1 个数据质量问题](docs/assets/dsh-ifc-qto-demo.gif)
+![dsh-ifc-qto quickstart 真实运行输出：6 个构件、6 条工程量、1 个数据质量问题](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-demo.gif)
 
 *同一段真实运行的动图版本。*
 

@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ifc-qto-hero-en-dark.webp">
-  <img src="docs/assets/dsh-ifc-qto-hero-en-light.webp" width="100%" alt="dsh-ifc-qto बैनर: IFC STEP टेक्स्ट से एलिमेंट और मात्रा एंटिटी लाइन-दर-लाइन पढ़ी जाती हैं, तीनों इकाइयाँ घोषित हैं, शून्य NetSideArea को गैर-धनात्मक चिह्नित किया जाता है, और कुल (लंबाई 8 100 mm, क्षेत्रफल 86.4 m², आयतन 25.92 m³) 11 पंक्तियों का CSV बनते हैं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-light.webp" width="100%" alt="dsh-ifc-qto बैनर: IFC STEP टेक्स्ट से एलिमेंट और मात्रा एंटिटी लाइन-दर-लाइन पढ़ी जाती हैं, तीनों इकाइयाँ घोषित हैं, शून्य NetSideArea को गैर-धनात्मक चिह्नित किया जाता है, और कुल (लंबाई 8 100 mm, क्षेत्रफल 86.4 m², आयतन 25.92 m³) 11 पंक्तियों का CSV बनते हैं">
 </picture>
 
 # dsh-ifc-qto
@@ -46,8 +46,8 @@ dsh plugin --profile <profile> add dsh-ifc-qto
 **आउटपुट**: एलिमेंट सूची (प्रकार, संख्या, नाम), मात्रा सारांश (लंबाई, क्षेत्रफल और आयतन के लिए संख्या/कुल/न्यूनतम/अधिकतम), डेटा-गुणवत्ता संकेत, और `$DSH_HOME/storages/dsh-ifc-qto/exports/` में CSV। **स्रोत फ़ाइल नहीं बदलती और कुछ अपलोड नहीं होता।**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ifc-qto-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ifc-qto-flow-v5-light.svg" width="100%" alt="dsh-ifc-qto संरचना: एक स्थानीय .ifc टेक्स्ट (ISO-10303-21 / IFC4) दो रीडर में बँटता है — ifc_unit_check तीनों इकाई घोषणाएँ अंकित करता है, ifc_ingest 14 एलिमेंट वर्ग और 3 मात्रा प्रकार निकालकर उन्हें ifc स्टोरेज डोमेन की models तालिका में model_id के रूप में रखता है; टेकऑफ़ शीट प्रति प्रकार count/total/min/max और गैर-धनात्मक समस्या निकालती है, और ifc_export_csv 11 पंक्तियों का CSV उसके sha256 के साथ अलग करता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-flow-v5-light.svg" width="100%" alt="dsh-ifc-qto संरचना: एक स्थानीय .ifc टेक्स्ट (ISO-10303-21 / IFC4) दो रीडर में बँटता है — ifc_unit_check तीनों इकाई घोषणाएँ अंकित करता है, ifc_ingest 14 एलिमेंट वर्ग और 3 मात्रा प्रकार निकालकर उन्हें ifc स्टोरेज डोमेन की models तालिका में model_id के रूप में रखता है; टेकऑफ़ शीट प्रति प्रकार count/total/min/max और गैर-धनात्मक समस्या निकालती है, और ifc_export_csv 11 पंक्तियों का CSV उसके sha256 के साथ अलग करता है">
 </picture>
 
 ## तीन चरणों में शुरुआत
@@ -154,11 +154,11 @@ ifc_export_csv   11 rows -> exports/ifc_92f1f2cfc519059a.csv (sha256 3e8f62d3e7f
 
 ## मापा गया डेटा
 
-![dsh-ifc-qto quickstart का वास्तविक रन: 6 एलिमेंट, 6 मात्राएँ, 1 डेटा-गुणवत्ता समस्या](docs/assets/quickstart.png)
+![dsh-ifc-qto quickstart का वास्तविक रन: 6 एलिमेंट, 6 मात्राएँ, 1 डेटा-गुणवत्ता समस्या](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/quickstart.png)
 
 *ऊपर की कैप्चर साथ दिए सिंथेटिक नमूने पर `node samples/quickstart/run.mjs` का वास्तविक रन है (2026-11-02), `samples/quickstart/expected/console.txt` से पंक्ति-दर-पंक्ति मेल खाता है; नमूने में केवल काल्पनिक प्रोजेक्ट और एलिमेंट आईडी हैं, कोई ग्राहक मॉडल नहीं।*
 
-![dsh-ifc-qto quickstart का वास्तविक रन: 6 एलिमेंट, 6 मात्राएँ, 1 डेटा-गुणवत्ता समस्या](docs/assets/dsh-ifc-qto-demo.gif)
+![dsh-ifc-qto quickstart का वास्तविक रन: 6 एलिमेंट, 6 मात्राएँ, 1 डेटा-गुणवत्ता समस्या](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-demo.gif)
 
 *उसी असली रन का एनिमेटेड संस्करण।*
 

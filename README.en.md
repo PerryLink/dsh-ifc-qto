@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ifc-qto-hero-en-dark.webp">
-  <img src="docs/assets/dsh-ifc-qto-hero-en-light.webp" width="100%" alt="dsh-ifc-qto banner: element and quantity entities are read line by line from the IFC STEP text, all three unit declarations are present, the zero NetSideArea is flagged non-positive, and the totals (length 8 100 mm, area 86.4 m², volume 25.92 m³) become an 11-row CSV">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-light.webp" width="100%" alt="dsh-ifc-qto banner: element and quantity entities are read line by line from the IFC STEP text, all three unit declarations are present, the zero NetSideArea is flagged non-positive, and the totals (length 8 100 mm, area 86.4 m², volume 25.92 m³) become an 11-row CSV">
 </picture>
 
 # dsh-ifc-qto
@@ -46,8 +46,8 @@ dsh plugin --profile <profile> add dsh-ifc-qto
 **Output**: an element inventory (type, count, name), a quantity summary (count/total/min/max for length, area and volume), data-quality hints, and a CSV under `$DSH_HOME/storages/dsh-ifc-qto/exports/`. **The source file is not modified and nothing is uploaded.**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-ifc-qto-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-ifc-qto-flow-v5-light.svg" width="100%" alt="dsh-ifc-qto structure: one local .ifc text (ISO-10303-21 / IFC4) fans into two readers — ifc_unit_check stamps the three unit declarations, ifc_ingest parses 14 element classes and 3 quantity kinds and stores them as model_id in the ifc storage domain's models table; the take-off sheet computes count/total/min/max per measurement kind plus the non-positive issue, and ifc_export_csv tears off the 11-row CSV with its sha256">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-flow-v5-light.svg" width="100%" alt="dsh-ifc-qto structure: one local .ifc text (ISO-10303-21 / IFC4) fans into two readers — ifc_unit_check stamps the three unit declarations, ifc_ingest parses 14 element classes and 3 quantity kinds and stores them as model_id in the ifc storage domain's models table; the take-off sheet computes count/total/min/max per measurement kind plus the non-positive issue, and ifc_export_csv tears off the 11-row CSV with its sha256">
 </picture>
 
 ## Three-step setup
@@ -154,11 +154,11 @@ ifc_export_csv   11 rows -> exports/ifc_92f1f2cfc519059a.csv (sha256 3e8f62d3e7f
 
 ## Measured data
 
-![dsh-ifc-qto quickstart real run: 6 elements, 6 quantities, 1 data-quality issue](docs/assets/quickstart.png)
+![dsh-ifc-qto quickstart real run: 6 elements, 6 quantities, 1 data-quality issue](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/quickstart.png)
 
 *The capture above is a real run of `node samples/quickstart/run.mjs` on the bundled synthetic sample (2026-11-02), line-for-line identical to `samples/quickstart/expected/console.txt`; the sample has fictional project and element ids only, no customer model.*
 
-![dsh-ifc-qto quickstart real run: 6 elements, 6 quantities, 1 data-quality issue](docs/assets/dsh-ifc-qto-demo.gif)
+![dsh-ifc-qto quickstart real run: 6 elements, 6 quantities, 1 data-quality issue](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-demo.gif)
 
 *The animated version of the same run.*
 
