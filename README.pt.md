@@ -11,7 +11,7 @@
 
 Um plugin de levantamento local para o DeepSeek Harness: lê texto ISO-10303-21, conta paredes, lajes, portas, janelas e outros elementos com seus valores `IfcQuantity`, resume por tipo de medição e exporta um CSV; o arquivo de origem não é alterado e nada sai da sua máquina.
 
-Última verificação: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
+Última verificação: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
 
 [Instalar](#instalação-em-três-passos) · [Configuração](#configuração) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
