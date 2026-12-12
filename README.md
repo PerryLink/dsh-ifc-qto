@@ -11,7 +11,7 @@
 
 面向 DeepSeek Harness 的本地清点插件：读 ISO-10303-21 文本，数出墙/板/门窗等构件与 IfcQuantity 工程量，按计量类型汇总后导出 CSV；原文件不动，全程不联网。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
@@ -355,7 +355,7 @@ node scripts/acceptance.mjs                              # 重跑公开 / 合成
 node samples/quickstart/run.mjs                          # 合成样例，应输出 4 次工具调用、1 个数据质量问题
 ```
 
-当前版本 `0.2.3`。
+当前版本 `0.2.4`。
 
 目录布局：
 
