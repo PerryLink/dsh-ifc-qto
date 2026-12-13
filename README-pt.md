@@ -357,7 +357,7 @@ node scripts/acceptance.mjs                              # repetir a aceitação
 node samples/quickstart/run.mjs                          # amostra sintética: 4 chamadas, 1 problema de qualidade
 ```
 
-Versão atual `0.2.1`.
+Versão atual `0.2.7`.
 
 Estrutura de diretórios:
 
