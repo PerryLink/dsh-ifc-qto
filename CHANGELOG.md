@@ -41,6 +41,12 @@
 
 ## [Unreleased]
 
+## [0.2.8] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool results are this plugin's genuine `ifc_unit_check` / `ifc_ingest` / `ifc_qto_summary` / `ifc_export_csv` output on `samples/quickstart/input/sample-building.ifc` (6 elements / 6 quantities, unit declarations complete, length 8100, area 86.4, volume 25.92, one E_IFC_QUANTITY_NON_POSITIVE NetSideArea=0 issue, 11-row CSV export). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors, assertions and sha256. README version lines (zh / en / es / pt / hi) synced to 0.2.8. Generated banner/flow/demo images stay in docs/assets. No code/API change.
+
 ## [0.2.7] - 2026-12-13
 
 ### Fixed

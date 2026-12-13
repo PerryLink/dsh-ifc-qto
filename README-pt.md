@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-light.webp" width="100%" alt="Banner do dsh-ifc-qto: entidades de elementos e quantidades são lidas linha a linha do texto STEP IFC, as três unidades estão declaradas, o valor zero NetSideArea é marcado como não positivo e os totais (comprimento 8 100 mm, área 86,4 m², volume 25,92 m³) viram um CSV de 11 linhas">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado de dsh-ifc-qto: a chamada ifc_qto_summary expandida na interface web do DeepSeek Harness, com os argumentos de entrada e o relatório de saída real">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>ifc_qto_summary</code> — o model_id devolvido por <code>ifc_ingest</code> (<code>ifc_92f1f2cfc519059a</code>) como entrada e o resumo real de quantidades que a ferramenta devolveu como saída; o mesmo turno contém quatro chamadas reais (verificação de unidades, ingestão, resumo QTO e exportação CSV) e o resumo final. A sessão é um fixture construído a partir das saídas reais da ferramenta e carregado pelo host, não um mockup.</sub>
 
 # dsh-ifc-qto
 
@@ -357,7 +356,7 @@ node scripts/acceptance.mjs                              # repetir a aceitação
 node samples/quickstart/run.mjs                          # amostra sintética: 4 chamadas, 1 problema de qualidade
 ```
 
-Versão atual `0.2.7`.
+Versão atual `0.2.8`.
 
 Estrutura de diretórios:
 
@@ -371,6 +370,8 @@ Estrutura de diretórios:
 | `samples/quickstart/` | Amostra sintética de edifício, `run.mjs` e o golden `expected/console.txt` / `result.json` |
 | `docs/assets/` | Imagens do README |
 | `evidence/` | Instantâneos das execuções de aceitação (`result.json`) |
+
+O hero do README é agora uma **captura real do cartão de resultado da ferramenta**, `docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png`: a saída real da ferramenta sobre a amostra incluída em `samples/quickstart` foi transformada por `make-session.mjs` numa sessão fixture v4 validada pelo host, renderizada pela interface web do DSH v0.3.0-rc.1 num `DSH_HOME` isolado e capturada com Playwright (2026-12-13; pipeline de captura: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). Os banners hero antigos gerados, o diagrama de fluxo e as imagens de demonstração permanecem em `docs/assets/` para ligações externas.
 
 O banner e o diagrama de estrutura são gerados por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow para os quatro banners webp de 1440x576, SVG escrito à mão para o diagrama claro/escuro de 1100x660) e podem ser reexecutados; o antigo SVG de versão única `docs/assets/dsh-ifc-qto-flow.svg` e os antigos `flow-{light,dark}.svg` são mantidos para que links externos não deem 404.
 

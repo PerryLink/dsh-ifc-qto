@@ -31,5 +31,37 @@
     "alt": "dsh-ifc-qto second capability run",
     "caption": "Illustrative mockup: rendered from command: node --test test/units.test.mjs — 3 tests passed, 0 failed (IFC unit-assignment check for length, area and volume.) Run 2026-11-01; rendered from the captured terminal output.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-ifc-qto real tool-result card: the ifc_qto_summary call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output report",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the ifc_qto_summary tool result from a fixture session built with the plugin's real output — the shipped quickstart workflow (unit check → ingest → QTO summary → CSV export) over samples/quickstart/input/sample-building.ifc: 6 elements / 6 quantities, length 8100, area 86.4, volume 25.92, one non-positive-quantity issue (NetSideArea=0), 11-row CSV. Not a mockup.",
+    "real": true,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T12:32:46.821Z",
+    "viewport": "1440x900",
+    "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-j/toolview-ifc-qto-20261213/session.v4.jsonl",
+    "session_id": "toolview-ifc-qto-20261213",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-j/scripts/capture-real-j.mjs <token-url-file> fixtures-j/plan-ifc.json",
+    "selectors": {
+      "tool_card": "[data-tool=\"ifc_qto_summary\"]",
+      "card_state_ok": "[data-tool=\"ifc_qto_summary\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"ifc_qto_summary\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "the fixture session declares 4 real tool calls (ifc_unit_check → ifc_ingest → ifc_qto_summary → ifc_export_csv, the repo's shipped quickstart workflow on samples/quickstart/input/sample-building.ifc); the capture expands the single [data-tool=\"ifc_qto_summary\"] card",
+      "card data-state == \"ok\" (data-variant \"others\")",
+      "card innerText contains \"ifc_qto_summary\" and the model id ifc_92f1f2cfc519059a returned by the real ifc_ingest call",
+      "input section shows the real arguments {\"model_id\": \"ifc_92f1f2cfc519059a\"}",
+      "output section is the tool's real render() text: \"QTO elements=6 quantities=6\"",
+      "the same fixture session contains the real outputs \"units issues=0\", \"IFC 6 elements / 6 quantities\" and \"CSV 11 rows\"",
+      "the final assistant summary states the real quickstart numbers, including 6 elements / 6 quantities, unit declarations complete, length 8100 (900–4200), area 86.4, volume 25.92, one E_IFC_QUANTITY_NON_POSITIVE NetSideArea=0 issue, and the 11-row CSV export of sha256 3e8f62d3e7fd6a56…",
+      "zero page errors; viewport 1440x900; PNG ≤ 400 KB"
+    ],
+    "image_sha256": "40b99b3626e51aeb1cd2f0bbbe5f1115368a6edd382d663d477d44c5e8ffe719",
+    "image_bytes": 119195
   }
 ]

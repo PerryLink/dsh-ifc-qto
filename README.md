@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-zh-light.webp" width="100%" alt="dsh-ifc-qto 横幅：从 IFC STEP 文本里逐行取出构件与工程量，三项单位声明齐全，0 值 NetSideArea 被标为非正数；汇总为长度 8 100 mm、面积 86.4 m²、体积 25.92 m³，并导出 11 行 CSV">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png" width="100%" alt="dsh-ifc-qto 真实工具结果卡片：DeepSeek Harness Web UI 中 ifc_qto_summary 工具调用展开后的输入参数与真实输出报告">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>ifc_qto_summary</code> 工具结果的真实渲染——输入是 <code>ifc_ingest</code> 返回的 model_id（<code>ifc_92f1f2cfc519059a</code>），输出是工具真实返回的工程量汇总摘要；同一轮里还有单位声明、CSV 导出等 4 次真实调用和最终汇总。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-ifc-qto
 
@@ -355,7 +354,7 @@ node scripts/acceptance.mjs                              # 重跑公开 / 合成
 node samples/quickstart/run.mjs                          # 合成样例，应输出 4 次工具调用、1 个数据质量问题
 ```
 
-当前版本 `0.2.7`。
+当前版本 `0.2.8`。
 
 目录布局：
 
@@ -369,6 +368,8 @@ node samples/quickstart/run.mjs                          # 合成样例，应输
 | `samples/quickstart/` | 合成建筑样例、`run.mjs` 与金标 `expected/console.txt` / `result.json` |
 | `docs/assets/` | README 配图 |
 | `evidence/` | 验收运行快照（`result.json`） |
+
+README 的 hero 已换成**真实工具结果截图** `docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png`：工具在 `samples/quickstart` 自带样例上的真实输出经 `make-session.mjs` 构造成宿主校验通过的 v4 会话 fixture，再由隔离 `DSH_HOME` 中的 DSH v0.3.0-rc.1 Web UI 渲染并用 Playwright 截图（2026-12-13；采集管线见 [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)）。程序生成的旧 hero、流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 开头横幅与结构图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Pillow 画 1440×576 横幅四张 webp，手写 SVG 画 1100×660 结构图深浅双版），可重复执行；旧的单版 `docs/assets/dsh-ifc-qto-flow.svg` 与旧的 `flow-{light,dark}.svg` 保留不删，避免外链 404。
 

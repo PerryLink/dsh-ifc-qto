@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-light.webp" width="100%" alt="dsh-ifc-qto banner: element and quantity entities are read line by line from the IFC STEP text, all three unit declarations are present, the zero NetSideArea is flagged non-positive, and the totals (length 8 100 mm, area 86.4 m², volume 25.92 m³) become an 11-row CSV">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png" width="100%" alt="dsh-ifc-qto real tool-result card: the ifc_qto_summary call expanded in the DeepSeek Harness Web UI, showing its input arguments and the tool's real output report">
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>ifc_qto_summary</code> tool result — the model_id returned by <code>ifc_ingest</code> (<code>ifc_92f1f2cfc519059a</code>) as input and the tool's genuine quantity-take-off summary as output; the same turn carries four real calls (unit check, ingest, QTO summary, CSV export) and the final summary. The session is a fixture built from the real tool outputs and loaded by the host, not a mockup.</sub>
 
 # dsh-ifc-qto
 
@@ -359,7 +358,7 @@ node scripts/acceptance.mjs                              # re-run public/synthet
 node samples/quickstart/run.mjs                          # synthetic sample: 4 tool calls, 1 data-quality issue
 ```
 
-Current version `0.2.7`.
+Current version `0.2.8`.
 
 Directory layout:
 
@@ -373,6 +372,8 @@ Directory layout:
 | `samples/quickstart/` | Synthetic building sample, `run.mjs`, and the golden `expected/console.txt` / `result.json` |
 | `docs/assets/` | README images |
 | `evidence/` | Acceptance run snapshots (`result.json`) |
+
+The README hero is now a **real tool-result-card screenshot**, `docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png`: the tool's genuine output on the shipped `samples/quickstart` sample was turned by `make-session.mjs` into a host-validated v4 session fixture, rendered by the DSH v0.3.0-rc.1 Web UI in an isolated `DSH_HOME`, and captured with Playwright (2026-12-13; capture pipeline: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md)). The generated older hero, flow and demo images stay in `docs/assets/` for external links.
 
 The banner and the structure diagram are generated programmatically by [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow for the four 1440x576 webp banners, hand-written SVG for the light/dark 1100x660 diagram) and are safe to re-run; the old single-version `docs/assets/dsh-ifc-qto-flow.svg` and the old `flow-{light,dark}.svg` are kept so existing external links do not 404.
 

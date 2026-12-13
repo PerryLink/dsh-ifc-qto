@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-hero-en-light.webp" width="100%" alt="dsh-ifc-qto बैनर: IFC STEP टेक्स्ट से एलिमेंट और मात्रा एंटिटी लाइन-दर-लाइन पढ़ी जाती हैं, तीनों इकाइयाँ घोषित हैं, शून्य NetSideArea को गैर-धनात्मक चिह्नित किया जाता है, और कुल (लंबाई 8 100 mm, क्षेत्रफल 86.4 m², आयतन 25.92 m³) 11 पंक्तियों का CSV बनते हैं">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png" width="100%" alt="dsh-ifc-qto का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में ifc_qto_summary कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और टूल की वास्तविक आउटपुट रिपोर्ट">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>ifc_qto_summary</code> टूल-परिणाम का Web UI रेंडर — इनपुट में <code>ifc_ingest</code> से मिला model_id (<code>ifc_92f1f2cfc519059a</code>) और आउटपुट में टूल द्वारा वास्तविक रूप से लौटाया गया मात्रा-सारांश; उसी टर्न में चार वास्तविक कॉल (यूनिट जाँच, इनजेस्ट, QTO सारांश, CSV निर्यात) और अंतिम सारांश हैं। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-ifc-qto
 
@@ -357,7 +356,7 @@ node scripts/acceptance.mjs                              # सार्वजन
 node samples/quickstart/run.mjs                          # सिंथेटिक नमूना: 4 टूल कॉल, 1 डेटा-गुणवत्ता समस्या
 ```
 
-वर्तमान संस्करण `0.2.7`।
+वर्तमान संस्करण `0.2.8`।
 
 निर्देशिका संरचना:
 
@@ -371,6 +370,8 @@ node samples/quickstart/run.mjs                          # सिंथेटि
 | `samples/quickstart/` | सिंथेटिक भवन नमूना, `run.mjs` और गोल्डन `expected/console.txt` / `result.json` |
 | `docs/assets/` | README चित्र |
 | `evidence/` | स्वीकृति रन स्नैपशॉट (`result.json`) |
+
+README का hero अब **वास्तविक टूल-परिणाम स्क्रीनशॉट** है, `docs/assets/dsh-ifc-qto-tool-card-2026-12-13.png`: शामिल `samples/quickstart` नमूने पर टूल का वास्तविक आउटपुट `make-session.mjs` से होस्ट द्वारा सत्यापित v4 सत्र fixture बनाया गया, अलग `DSH_HOME` में DSH v0.3.0-rc.1 Web UI ने उसे रेंडर किया और Playwright से स्क्रीनशॉट लिया गया (2026-12-13; कैप्चर पाइपलाइन: [`00-live/fleet-2026-12-13/assets/toolview-capture/README.md`](https://github.com/PerryLink/deepseek-community-hub/blob/main/00-live/fleet-2026-12-13/assets/toolview-capture/README.md))। पुराने प्रोग्रामेटिक hero, फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 बैनर और संरचना आरेख [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) द्वारा प्रोग्रामेटिक रूप से बनते हैं (चार 1440x576 webp बैनर Pillow से, 1100x660 हल्का/गहरा आरेख हाथ से लिखे SVG से) और सुरक्षित रूप से दोबारा चलाए जा सकते हैं; पुराना एकल-संस्करण `docs/assets/dsh-ifc-qto-flow.svg` और पुराने `flow-{light,dark}.svg` बाहरी लिंक के 404 से बचने के लिए रखे गए हैं।
 
