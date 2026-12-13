@@ -158,7 +158,7 @@ ifc_export_csv   11 rows -> exports/ifc_92f1f2cfc519059a.csv (sha256 3e8f62d3e7f
 
 ![dsh-ifc-qto quickstart 真实运行输出：6 个构件、6 条工程量、1 个数据质量问题](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-demo.gif)
 
-*同一段真实运行的动图版本。*
+*同一段命令输出的示意动图版本（Illustrative mockup）。*
 
 公开 / 合成验收由 `scripts/acceptance.mjs` 重跑，明细落在 `ACCEPTANCE.csv`。以下为全部 8 行（原样引用；完整列含 `script` 与 `evidence_sha256`）：
 
@@ -355,7 +355,7 @@ node scripts/acceptance.mjs                              # 重跑公开 / 合成
 node samples/quickstart/run.mjs                          # 合成样例，应输出 4 次工具调用、1 个数据质量问题
 ```
 
-当前版本 `0.2.6`。
+当前版本 `0.2.7`。
 
 目录布局：
 

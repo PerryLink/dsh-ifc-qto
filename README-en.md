@@ -160,6 +160,8 @@ ifc_export_csv   11 rows -> exports/ifc_92f1f2cfc519059a.csv (sha256 3e8f62d3e7f
 
 ![dsh-ifc-qto quickstart real run: 6 elements, 6 quantities, 1 data-quality issue](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-demo.gif)
 
+*Illustrative mockup — frames rendered from the real command output; not a screenshot.*
+
 *The animated version of the same run.*
 
 The public/synthetic acceptance suite is reproduced with `scripts/acceptance.mjs`; details live in `ACCEPTANCE.csv`. These are all 8 rows, quoted verbatim (the full file also carries `script` and `evidence_sha256`):
@@ -357,7 +359,7 @@ node scripts/acceptance.mjs                              # re-run public/synthet
 node samples/quickstart/run.mjs                          # synthetic sample: 4 tool calls, 1 data-quality issue
 ```
 
-Current version `0.2.6`.
+Current version `0.2.7`.
 
 Directory layout:
 

@@ -3,29 +3,33 @@
     "path": "docs/assets/quickstart.png",
     "kind": "quickstart",
     "alt": "dsh-ifc-qto quickstart terminal run",
-    "caption": "Real command: node samples/quickstart/run.mjs — 4 tool calls on the shipped synthetic sample (6 elements, 6 quantities, 1 data-quality issue). The image is a 1:1 render of samples/quickstart/expected/console.txt; nothing was re-typed.",
+    "caption": "Illustrative mockup: rendered from command: node samples/quickstart/run.mjs — 4 tool calls on the shipped synthetic sample (6 elements, 6 quantities, 1 data-quality issue). The image is a 1:1 render of samples/quickstart/expected/console.txt; nothing was re-typed.",
     "command": "node samples/quickstart/run.mjs",
     "run_at": "2026-11-13T20:01:58+08:00",
     "output_sha256": "d316de344ce73ac6b77026d9c0c727092a8652ad78beb43ebfb68cc446325b23",
     "log_sha256": "15aa76ff647c61d8cc7577d89083e2b5af3144fe3a8ea6be1d6c836bb474d70b",
-    "render": "scripts/render-capture.py samples/quickstart/expected/console.txt docs/assets/quickstart.png (CJK-capable font via RENDER_CAPTURE_FONT)"
+    "render": "scripts/render-capture.py samples/quickstart/expected/console.txt docs/assets/quickstart.png (CJK-capable font via RENDER_CAPTURE_FONT)",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-ifc-qto-capability.png",
     "kind": "capability",
     "alt": "dsh-ifc-qto real test run",
-    "caption": "Real command: node --test test/qto-summary.test.mjs — 3 tests passed, 0 failed (QTO totals per measurement kind and non-positive detection). Run 2026-11-01; the image is rendered from the captured terminal output."
+    "caption": "Illustrative mockup: rendered from command: node --test test/qto-summary.test.mjs — 3 tests passed, 0 failed (QTO totals per measurement kind and non-positive detection). Run 2026-11-01; the image is rendered from the captured terminal output.",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-ifc-qto-flow.svg",
     "kind": "flow",
     "alt": "dsh-ifc-qto flow diagram",
-    "caption": "Pipeline diagram, schematic not test evidence."
+    "caption": "Illustrative mockup: Pipeline diagram, schematic not test evidence.",
+    "illustrative": true
   },
   {
     "path": "docs/assets/dsh-ifc-qto-capability2.png",
     "kind": "capability",
     "alt": "dsh-ifc-qto second capability run",
-    "caption": "Real command: node --test test/units.test.mjs — 3 tests passed, 0 failed (IFC unit-assignment check for length, area and volume.) Run 2026-11-01; rendered from the captured terminal output."
+    "caption": "Illustrative mockup: rendered from command: node --test test/units.test.mjs — 3 tests passed, 0 failed (IFC unit-assignment check for length, area and volume.) Run 2026-11-01; rendered from the captured terminal output.",
+    "illustrative": true
   }
 ]

@@ -154,11 +154,11 @@ ifc_export_csv   11 rows -> exports/ifc_92f1f2cfc519059a.csv (sha256 3e8f62d3e7f
 
 ## Datos medidos
 
-![Ejecución real del quickstart de dsh-ifc-qto: 6 elementos, 6 cantidades, 1 problema de calidad de datos](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/quickstart.png)
+![mockup ilustrativo (salida real renderizada) del quickstart de dsh-ifc-qto: 6 elementos, 6 cantidades, 1 problema de calidad de datos](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/quickstart.png)
 
-*La captura es una ejecución real de `node samples/quickstart/run.mjs` sobre la muestra sintética incluida (2026-11-02), idéntica línea a línea a `samples/quickstart/expected/console.txt`; la muestra solo tiene proyecto y elementos ficticios, sin modelo de cliente.*
+*La captura es una mockup ilustrativo (salida real renderizada) de `node samples/quickstart/run.mjs` sobre la muestra sintética incluida (2026-11-02), idéntica línea a línea a `samples/quickstart/expected/console.txt`; la muestra solo tiene proyecto y elementos ficticios, sin modelo de cliente.*
 
-![Ejecución real del quickstart de dsh-ifc-qto: 6 elementos, 6 cantidades, 1 problema de calidad de datos](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-demo.gif)
+![mockup ilustrativo (salida real renderizada) del quickstart de dsh-ifc-qto: 6 elementos, 6 cantidades, 1 problema de calidad de datos](https://raw.githubusercontent.com/PerryLink/dsh-ifc-qto/main/docs/assets/dsh-ifc-qto-demo.gif)
 
 *La versión animada de la misma ejecución.*
 
