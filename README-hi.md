@@ -15,10 +15,10 @@ DeepSeek Harness के लिए स्थानीय टेकऑफ़ प�
 [इंस्टॉल](#तीन-चरणों-में-शुरुआत) · [कॉन्फ़िगरेशन](#कॉन्फ़िगरेशन) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-3366CC?style=flat-square&labelColor=2B3245)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-%E2%89%A50.2.1--rc.3%20%3C0.4.0-4B67B4?style=flat-square&labelColor=2B3245)](#अनुकूलता)
+[![DSH](https://img.shields.io/badge/DSH-%3E%3D0.2.1--rc.3%20%3C0.4.0%20%7C%7C%20%3E%3D0.2.3--0%20%3C0.3.0--0-4B67B4?style=flat-square&labelColor=2B3245)](#अनुकूलता)
 [![npm](https://img.shields.io/npm/v/dsh-ifc-qto?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-ifc-qto)
 [![CI](https://img.shields.io/github/actions/workflow/status/PerryLink/dsh-ifc-qto/ci.yml?branch=main&label=CI&style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-ifc-qto/actions/workflows/ci.yml)
-[![Node](https://img.shields.io/badge/node-%E2%89%A524.9%20%3C25-339933?style=flat-square&labelColor=2B3245)](#अनुकूलता)
+[![Node](https://img.shields.io/badge/node-%3E%3D24.9.0%20%3C25-339933?style=flat-square&labelColor=2B3245)](#अनुकूलता)
 
 [![Stars](https://img.shields.io/github/stars/PerryLink/dsh-ifc-qto?style=flat-square&labelColor=2B3245)](https://github.com/PerryLink/dsh-ifc-qto/stargazers)
 [![npm downloads](https://img.shields.io/npm/dm/dsh-ifc-qto?style=flat-square&labelColor=2B3245&color=CB3837)](https://www.npmjs.com/package/dsh-ifc-qto)
@@ -258,7 +258,7 @@ export DSH_IFC_HOME=/path/to/ifc-data   # Windows PowerShell: $env:DSH_IFC_HOME 
 <details>
 <summary>इंस्टॉल नहीं होता या सक्रिय नहीं होता — क्या जाँचें?</summary>
 
-`node --version` (`>=24.9 <25`) और `dsh --version` (`>=0.2.1-rc.3 <0.4.0`) देखें, फिर `dsh --profile <profile> --dump-config | grep dsh-ifc-qto` से माउंट की पुष्टि करें। प्लगइन को होस्ट की दोनों सेवाएँ `tools` और `storageDomain` चाहिए; एक भी न हो तो यह लागू नहीं होगा। पूरे चरण [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md) में हैं।
+`node --version` (`>=24.9.0 <25`) और `dsh --version` (`>=0.2.1-rc.3 <0.4.0 || >=0.2.3-0 <0.3.0-0`) देखें, फिर `dsh --profile <profile> --dump-config | grep dsh-ifc-qto` से माउंट की पुष्टि करें। प्लगइन को होस्ट की दोनों सेवाएँ `tools` और `storageDomain` चाहिए; एक भी न हो तो यह लागू नहीं होगा। पूरे चरण [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md) में हैं।
 
 </details>
 
@@ -320,7 +320,7 @@ export DSH_IFC_HOME=/path/to/ifc-data   # Windows PowerShell: $env:DSH_IFC_HOME 
 
 | सतह | स्थिति |
 |---|---|
-| Harness | `dsh >=0.2.1-rc.3 <0.4.0` (`package.json` का `engines.dsh`) |
+| Harness | `dsh >=0.2.1-rc.3 <0.4.0 \|\| >=0.2.3-0 <0.3.0-0` (`package.json` का `engines.dsh`) |
 | Node | `>=24.9.0 <25` (`.nvmrc`: 24) |
 | होस्ट सेवाएँ | `tools` और `storageDomain` रचना आवश्यक (देखें `inject`, `src/plugin/index.ts`) |
 | प्लेटफ़ॉर्म | जहाँ DSH चले; केवल स्थानीय फ़ाइलें, कोई ब्राउज़र हाफ़ नहीं |
