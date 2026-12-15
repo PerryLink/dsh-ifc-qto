@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased]
+
+## [0.2.9] - 2026-12-15
+
+### Fixed
+
+- Security, correctness, documentation, and DSH 0.3.x compatibility fixes from the 2026-12-14 audit; peer dependencies and docs aligned to the 0.3 line.
+
 ## [0.2.0] — 2026-11-13
 
 ### Breaking
@@ -38,8 +46,6 @@
 ### Added
 
 - Unit-declaration check tool: verify the model declares an `IFCUNITASSIGNMENT` with length, area and volume SI units before any take-off is trusted. Verified by `node --test test/*.test.mjs` (12/12).
-
-## [Unreleased]
 
 ## [0.2.8] - 2026-12-13
 
