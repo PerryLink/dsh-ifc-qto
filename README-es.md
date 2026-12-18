@@ -10,7 +10,7 @@
 
 Un plugin de medición local para DeepSeek Harness: lee texto ISO-10303-21, cuenta muros, losas, puertas, ventanas y otros elementos con sus valores `IfcQuantity`, resume por tipo de medición y exporta un CSV; el archivo de origen no se modifica y nada sale de tu máquina.
 
-Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -356,7 +356,7 @@ node scripts/acceptance.mjs                              # repetir la aceptació
 node samples/quickstart/run.mjs                          # muestra sintética: 4 llamadas, 1 problema de calidad
 ```
 
-Versión actual `0.2.9`.
+Versión actual `0.2.10`.
 
 Estructura de directorios:
 

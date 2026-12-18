@@ -10,7 +10,7 @@
 
 A local take-off plugin for DeepSeek Harness: read ISO-10303-21 text, count walls, slabs, doors, windows and other elements with their IfcQuantity values, summarize by measurement kind, and export a CSV; the source file is never modified and nothing leaves your machine.
 
-Last verified on DeepSeek Harness `dsh-v0.3.0-rc.1` (2026-12-12).
+Last verified on DeepSeek Harness `dsh-v0.3.0-rc.4` (2026-12-18).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
@@ -358,7 +358,7 @@ node scripts/acceptance.mjs                              # re-run public/synthet
 node samples/quickstart/run.mjs                          # synthetic sample: 4 tool calls, 1 data-quality issue
 ```
 
-Current version `0.2.9`.
+Current version `0.2.10`.
 
 Directory layout:
 
