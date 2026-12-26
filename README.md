@@ -27,7 +27,7 @@ pnpm install --frozen-lockfile && pnpm build
 node samples/quickstart/run.mjs
 ```
 
-3. 在会话中传入本地 `.ifc` 文本，先执行 `ifc_unit_check` 与 `ifc_ingest` 拿到 `model_id`，再调用 `ifc_qto_summary` 与 `ifc_export_csv`。
+3. 装完后第一句试试：在会话中传入本地 `.ifc` 文本，先执行 `ifc_unit_check` 与 `ifc_ingest` 拿到 `model_id`，再调用 `ifc_qto_summary` 与 `ifc_export_csv`。
 
 ![dsh-ifc-qto 快速上手输出](docs/assets/quickstart.png)
 
