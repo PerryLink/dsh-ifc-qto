@@ -31,6 +31,11 @@ node samples/quickstart/run.mjs
 
 ![dsh-ifc-qto 快速上手输出](docs/assets/quickstart.png)
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **单位声明核查**：`ifc_unit_check` 检查 `IfcUnitAssignment` 及长度、面积、体积三类 `IfcSIUnit`，缺失时返回明确的 `E_IFC_*UNIT*_MISSING` 列表。
@@ -76,7 +81,7 @@ node samples/quickstart/run.mjs
 ## 兼容性
 
 <!-- automd:compat -->
-Node >=24.9.0 <25 | DSH >=0.4.0-alpha.1 <0.5.0-0 | License: Apache-2.0
+Node >=24.9.0 <25 | DSH >=0.4.0-rc.1 <0.5.0-0 | License: Apache-2.0
 <!-- /automd:compat -->
 
 <!-- automd:npm-downloads -->
