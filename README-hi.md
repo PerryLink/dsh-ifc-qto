@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 
-[中文](README.md) · [English](README-en.md)
+[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 DeepSeek Harness (DSH) के लिए ऑफ़लाइन टेक्स्ट-स्तरीय IFC (ISO-10303-21 / IFC4) तत्व इन्वेंटरी और मात्रा टेकऑफ़ (QTO) प्लगइन। SI इकाई घोषणाओं की जांच करता है, 14 भवन तत्व प्रकारों और 3 `IfcQuantity*` इकाई परिवारों की सूची बनाता है, गैर-सकारात्मक डेटा-गुणवत्ता समस्याओं को चिह्नित करता है, और SHA-256-हैश किए गए CSV निर्यात करता है।
 

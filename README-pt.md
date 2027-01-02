@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE) [![DSH plugin](https://img.shields.io/badge/dsh--plugin-✅-green)](https://github.com/topics/dsh-plugin)
 
-[中文](README.md) · [English](README-en.md)
+[简体中文](README.md) · [繁體中文](README-zh-TW.md) · [English](README-en.md) · [日本語](README-ja.md) · [한국어](README-ko.md) · [हिन्दी](README-hi.md) · [Español](README-es.md) · [Português](README-pt.md) · [Français](README-fr.md) · [Deutsch](README-de.md) · [Русский](README-ru.md)
 
 Plugin offline de inventário de elementos e levantamento de quantitativos (QTO) em nível de texto para IFC (ISO-10303-21 / IFC4) no DeepSeek Harness (DSH). Verifica declarações de unidades SI, inventaria 14 tipos de elementos construtivos e 3 famílias de entidades `IfcQuantity*`, sinaliza problemas de qualidade de dados não positivos e exporta CSVs com hash SHA-256.
 
